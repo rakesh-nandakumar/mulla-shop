@@ -41,7 +41,7 @@ CREATE TABLE IF NOT EXISTS refresh_tokens (
 -- Default admin: admin@mullashop.com / admin123
 -- Password hash for 'admin123' using bcrypt
 INSERT INTO admins (email, password, name, role) VALUES
-('admin@mullashop.com', '$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'Admin User', 'admin')
+('admin@mullashop.com', '$2b$10$J1nC7Lye3UWy2qCfMjE8QuvqV3hGnRSd8ZKuWf3BKrt32tL38h4iO', 'Admin User', 'admin')
 ON DUPLICATE KEY UPDATE name = VALUES(name);
 
 -- ===========================================

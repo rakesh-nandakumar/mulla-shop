@@ -70,31 +70,34 @@
 ## 🛠️ Technology Stack
 
 ### Frontend
-| Technology | Purpose |
-|------------|---------|
-| React 18 | UI Framework |
-| TypeScript | Type Safety |
-| Vite | Build Tool |
+
+| Technology     | Purpose                 |
+| -------------- | ----------------------- |
+| React 18       | UI Framework            |
+| TypeScript     | Type Safety             |
+| Vite           | Build Tool              |
 | TanStack Query | Data Fetching & Caching |
-| Tailwind CSS | Styling |
-| Shadcn/UI | Component Library |
+| Tailwind CSS   | Styling                 |
+| Shadcn/UI      | Component Library       |
 
 ### Backend
-| Technology | Purpose |
-|------------|---------|
-| Node.js | Runtime |
-| Express.js | Web Framework |
-| MySQL 8.0 | Primary Database |
-| Redis | Caching Layer |
-| RabbitMQ | Message Queue |
-| JWT | Authentication |
+
+| Technology | Purpose          |
+| ---------- | ---------------- |
+| Node.js    | Runtime          |
+| Express.js | Web Framework    |
+| MySQL 8.0  | Primary Database |
+| Redis      | Caching Layer    |
+| RabbitMQ   | Message Queue    |
+| JWT        | Authentication   |
 
 ### DevOps
-| Technology | Purpose |
-|------------|---------|
-| Docker | Containerization |
-| Docker Compose | Local Orchestration |
-| Kubernetes | Production Orchestration |
+
+| Technology     | Purpose                  |
+| -------------- | ------------------------ |
+| Docker         | Containerization         |
+| Docker Compose | Local Orchestration      |
+| Kubernetes     | Production Orchestration |
 
 ---
 
@@ -127,22 +130,22 @@ docker-compose up --build
 
 ### Default Admin Credentials
 
-| Email | Password |
-|-------|----------|
+| Email               | Password |
+| ------------------- | -------- |
 | admin@mullashop.com | admin123 |
 
 ### Available Ports
 
-| Service | Port |
-|---------|------|
-| Frontend | 5173 |
-| API Gateway | 3000 |
-| Auth Service | 3001 |
-| Product Service | 3002 |
-| Order Service | 3003 |
-| MySQL | 3306 |
-| Redis | 6379 |
-| RabbitMQ | 5672 |
+| Service             | Port  |
+| ------------------- | ----- |
+| Frontend            | 5173  |
+| API Gateway         | 3000  |
+| Auth Service        | 3001  |
+| Product Service     | 3002  |
+| Order Service       | 3003  |
+| MySQL               | 3306  |
+| Redis               | 6379  |
+| RabbitMQ            | 5672  |
 | RabbitMQ Management | 15672 |
 
 ---
@@ -156,38 +159,42 @@ Interactive API documentation is available via Swagger UI:
 ### API Endpoints Overview
 
 #### Authentication
-| Method | Endpoint | Description | Auth Required |
-|--------|----------|-------------|---------------|
-| POST | /api/auth/login | Admin login | No |
-| POST | /api/auth/register | Register admin | No |
-| GET | /api/auth/me | Get current admin | Yes |
-| POST | /api/auth/refresh | Refresh token | No |
+
+| Method | Endpoint           | Description       | Auth Required |
+| ------ | ------------------ | ----------------- | ------------- |
+| POST   | /api/auth/login    | Admin login       | No            |
+| POST   | /api/auth/register | Register admin    | No            |
+| GET    | /api/auth/me       | Get current admin | Yes           |
+| POST   | /api/auth/refresh  | Refresh token     | No            |
 
 #### Products
-| Method | Endpoint | Description | Auth Required |
-|--------|----------|-------------|---------------|
-| GET | /api/products | List products | No |
-| GET | /api/products/:id | Get product | No |
-| POST | /api/products | Create product | Yes |
-| PUT | /api/products/:id | Update product | Yes |
-| DELETE | /api/products/:id | Delete product | Yes |
+
+| Method | Endpoint          | Description    | Auth Required |
+| ------ | ----------------- | -------------- | ------------- |
+| GET    | /api/products     | List products  | No            |
+| GET    | /api/products/:id | Get product    | No            |
+| POST   | /api/products     | Create product | Yes           |
+| PUT    | /api/products/:id | Update product | Yes           |
+| DELETE | /api/products/:id | Delete product | Yes           |
 
 #### Categories
-| Method | Endpoint | Description | Auth Required |
-|--------|----------|-------------|---------------|
-| GET | /api/categories | List categories | No |
-| POST | /api/categories | Create category | Yes |
-| PUT | /api/categories/:id | Update category | Yes |
-| DELETE | /api/categories/:id | Delete category | Yes |
+
+| Method | Endpoint            | Description     | Auth Required |
+| ------ | ------------------- | --------------- | ------------- |
+| GET    | /api/categories     | List categories | No            |
+| POST   | /api/categories     | Create category | Yes           |
+| PUT    | /api/categories/:id | Update category | Yes           |
+| DELETE | /api/categories/:id | Delete category | Yes           |
 
 #### Orders
-| Method | Endpoint | Description | Auth Required |
-|--------|----------|-------------|---------------|
-| GET | /api/orders | List orders | Yes |
-| POST | /api/orders | Create order | No |
-| GET | /api/orders/:id | Get order | Yes |
-| PATCH | /api/orders/:id/status | Update status | Yes |
-| GET | /api/orders/stats | Dashboard stats | Yes |
+
+| Method | Endpoint               | Description     | Auth Required |
+| ------ | ---------------------- | --------------- | ------------- |
+| GET    | /api/orders            | List orders     | Yes           |
+| POST   | /api/orders            | Create order    | No            |
+| GET    | /api/orders/:id        | Get order       | Yes           |
+| PATCH  | /api/orders/:id/status | Update status   | Yes           |
+| GET    | /api/orders/stats      | Dashboard stats | Yes           |
 
 ---
 
@@ -198,6 +205,7 @@ Interactive API documentation is available via Swagger UI:
 Central entry point for all client requests.
 
 **Features:**
+
 - Request routing to microservices
 - JWT token validation
 - Rate limiting (100 requests/15 min)
@@ -210,6 +218,7 @@ Central entry point for all client requests.
 Handles user authentication and authorization.
 
 **Features:**
+
 - Admin registration and login
 - JWT token generation
 - Password hashing (bcrypt)
@@ -221,6 +230,7 @@ Handles user authentication and authorization.
 Manages product catalog and inventory.
 
 **Features:**
+
 - CRUD operations for products
 - Category management
 - Stock tracking
@@ -232,6 +242,7 @@ Manages product catalog and inventory.
 Processes customer orders.
 
 **Features:**
+
 - Order creation (guest checkout)
 - Order status management
 - Order history
@@ -243,18 +254,21 @@ Processes customer orders.
 ## 🔐 Security Features
 
 ### Authentication & Authorization
+
 - **JWT Tokens**: Secure token-based authentication
 - **Token Expiry**: 24-hour access tokens
 - **Refresh Tokens**: Long-lived tokens for seamless re-authentication
 - **Password Hashing**: bcrypt with salt rounds
 
 ### API Security
+
 - **Rate Limiting**: Prevents abuse (100 req/15 min)
 - **CORS**: Configurable origin restrictions
 - **Helmet.js**: HTTP security headers
 - **Input Validation**: Request payload validation
 
 ### Data Security
+
 - **Encrypted Connections**: Database SSL support
 - **Environment Variables**: Secrets management
 - **SQL Injection Prevention**: Parameterized queries
@@ -278,6 +292,7 @@ npm test
 ### Test Coverage
 
 Each service includes Jest test suites with coverage reports:
+
 - Unit tests for business logic
 - Integration tests for API endpoints
 - Coverage reports in `/coverage` folder
@@ -375,11 +390,11 @@ mulla-shop/
 
 ### RabbitMQ Events
 
-| Event | Publisher | Subscribers | Description |
-|-------|-----------|-------------|-------------|
-| order.created | Order Service | Product Service | New order placed |
-| order.status.updated | Order Service | - | Order status changed |
-| product.stock.updated | Product Service | Order Service | Stock level changed |
+| Event                 | Publisher       | Subscribers     | Description          |
+| --------------------- | --------------- | --------------- | -------------------- |
+| order.created         | Order Service   | Product Service | New order placed     |
+| order.status.updated  | Order Service   | -               | Order status changed |
+| product.stock.updated | Product Service | Order Service   | Stock level changed  |
 
 ### Event Flow Example
 
@@ -429,14 +444,14 @@ Customer Places Order
 
 Each service uses environment variables for configuration:
 
-| Variable | Description | Default |
-|----------|-------------|---------|
-| NODE_ENV | Environment mode | development |
-| PORT | Service port | varies |
-| DB_HOST | MySQL host | mysql |
-| DB_USER | Database user | mulla_user |
-| JWT_SECRET | JWT signing key | (required) |
-| REDIS_URL | Redis connection | redis://redis:6379 |
+| Variable     | Description         | Default              |
+| ------------ | ------------------- | -------------------- |
+| NODE_ENV     | Environment mode    | development          |
+| PORT         | Service port        | varies               |
+| DB_HOST      | MySQL host          | mysql                |
+| DB_USER      | Database user       | mulla_user           |
+| JWT_SECRET   | JWT signing key     | (required)           |
+| REDIS_URL    | Redis connection    | redis://redis:6379   |
 | RABBITMQ_URL | RabbitMQ connection | amqp://rabbitmq:5672 |
 
 ---

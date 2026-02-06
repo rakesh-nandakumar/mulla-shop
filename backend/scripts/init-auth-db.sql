@@ -62,5 +62,5 @@ CREATE INDEX idx_audit_log_created ON audit_log(created_at);
 -- Insert default admin (password: admin123)
 -- bcrypt hash for 'admin123'
 INSERT INTO admins (email, password, name, role) VALUES 
-('admin@mullashop.com', '$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'Admin User', 'super_admin')
+('admin@mullashop.com', '$2b$10$J1nC7Lye3UWy2qCfMjE8QuvqV3hGnRSd8ZKuWf3BKrt32tL38h4iO', 'Admin User', 'super_admin')
 ON DUPLICATE KEY UPDATE email = email;

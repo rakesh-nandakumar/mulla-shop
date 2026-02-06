@@ -87,13 +87,13 @@ npm run dev
 
 ### Service URLs
 
-| Service | URL | Description |
-|---------|-----|-------------|
-| API Gateway | http://localhost:3000 | Main entry point |
-| Auth Service | http://localhost:3001 | Admin authentication |
-| Product Service | http://localhost:3002 | Products & categories |
-| Order Service | http://localhost:3003 | Order management |
-| Notification Service | http://localhost:3004 | Email notifications |
+| Service              | URL                   | Description           |
+| -------------------- | --------------------- | --------------------- |
+| API Gateway          | http://localhost:3000 | Main entry point      |
+| Auth Service         | http://localhost:3001 | Admin authentication  |
+| Product Service      | http://localhost:3002 | Products & categories |
+| Order Service        | http://localhost:3003 | Order management      |
+| Notification Service | http://localhost:3004 | Email notifications   |
 
 ## 🔐 Default Admin Credentials
 
@@ -148,9 +148,9 @@ PATCH /api/orders/:id/status         - Update status (admin)
 
 ### Events
 
-| Event | Publisher | Subscriber | Description |
-|-------|-----------|------------|-------------|
-| ORDER_CREATED | Order Service | Notification Service | New order placed |
+| Event                | Publisher     | Subscriber           | Description          |
+| -------------------- | ------------- | -------------------- | -------------------- |
+| ORDER_CREATED        | Order Service | Notification Service | New order placed     |
 | ORDER_STATUS_UPDATED | Order Service | Notification Service | Order status changed |
 
 ### Email Notifications
